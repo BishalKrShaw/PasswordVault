@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4BF359C2300E78F200D0BADD /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 4BF359C1300E78F200D0BADD /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		4BF359A5300E6E1300D0BADD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		4BF35997300E6E1100D0BADD /* PasswordVault.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PasswordVault.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4BF359A4300E6E1300D0BADD /* PasswordVaultTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PasswordVaultTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4BF359AE300E6E1300D0BADD /* PasswordVaultUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PasswordVaultUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BF359C1300E78F200D0BADD /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		4BF3598E300E6E1100D0BADD = {
 			isa = PBXGroup;
 			children = (
+				4BF359C1300E78F200D0BADD /* README.md */,
 				4BF35999300E6E1100D0BADD /* PasswordVault */,
 				4BF359A7300E6E1300D0BADD /* PasswordVaultTests */,
 				4BF359B1300E6E1300D0BADD /* PasswordVaultUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4BF359C2300E78F200D0BADD /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
